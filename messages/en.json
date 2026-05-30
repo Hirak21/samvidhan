@@ -1,0 +1,157 @@
+{
+  "nav": {
+    "home": "Home",
+    "constitution": "Constitution",
+    "discuss": "Discuss",
+    "report": "Report Violation",
+    "signIn": "Sign In",
+    "signOut": "Sign Out",
+    "knowYourRights": "Know Your Rights"
+  },
+  "home": {
+    "hero": {
+      "badge": "Based on the Constitution of India",
+      "title": "Know Your",
+      "titleHighlight": "Fundamental Rights",
+      "subtitle": "An open platform for civic awareness, free speech, and constitutional education — rooted in Part III of the Indian Constitution.",
+      "exploreCta": "Explore the Constitution",
+      "rightsCta": "Know Your Rights",
+      "discussCta": "Join Discussions"
+    },
+    "features": {
+      "learn": {
+        "title": "Learn the Constitution",
+        "description": "Browse every Fundamental Right, Directive Principle, and Fundamental Duty with plain-English explanations and landmark case laws."
+      },
+      "discuss": {
+        "title": "Freedom to Discuss",
+        "description": "Engage in civil discourse about constitutional rights, share opinions, and learn from expert-verified perspectives."
+      },
+      "report": {
+        "title": "Report Violations",
+        "description": "Document fundamental rights violations and get connected to legal resources and helplines."
+      },
+      "rights": {
+        "title": "Know Your Rights",
+        "description": "Find your situation and learn which Fundamental Rights protect you with real-world scenarios."
+      }
+    },
+    "rightsOverview": {
+      "title": "What Are Fundamental Rights?",
+      "description": "Fundamental Rights, enshrined in Part III (Articles 14–35) of the Indian Constitution, are the basic human rights guaranteed to all citizens. They ensure that the state cannot infringe upon individual dignity, freedom, and equality. The Supreme Court can enforce these rights under Article 32.",
+      "rightToEquality": "Right to Equality",
+      "rightToFreedom": "Right to Freedom",
+      "againstExploitation": "Right against Exploitation",
+      "freedomOfReligion": "Freedom of Religion",
+      "culturalRights": "Cultural & Educational Rights",
+      "constitutionalRemedies": "Right to Constitutional Remedies",
+      "articles": "Articles"
+    },
+    "quote": {
+      "text": "\"The Constitution is the guide of the nation.\"",
+      "author": "— Dr. B.R. Ambedkar"
+    }
+  },
+  "constitution": {
+    "title": "The Constitution of India",
+    "description": "Browse the Fundamental Rights, Directive Principles, and Duties enshrined in the Constitution. Each article includes a plain-English explanation and landmark Supreme Court cases.",
+    "backToConstitution": "Back to Constitution",
+    "constitutionalText": "Constitutional Text",
+    "plainExplanation": "Plain-English Explanation",
+    "landmarkCases": "Landmark Supreme Court Cases",
+    "impact": "Impact",
+    "articles_one": "article",
+    "articles_other": "articles",
+    "cases_one": "case",
+    "cases_other": "cases",
+    "noArticles": "No articles in this category"
+  },
+  "rights": {
+    "title": "Know Your Rights",
+    "description": "Find your situation and learn which Fundamental Rights protect you.",
+    "whatSituation": "What situation applies to you?",
+    "allFundamentalRights": "All Fundamental Rights",
+    "scenarios": {
+      "arrest": "I was arrested or detained",
+      "arrestDesc": "You have the right to know the grounds of arrest, consult a lawyer, and be produced before a magistrate within 24 hours.",
+      "discrimination": "I am being discriminated against",
+      "discriminationDesc": "The state cannot discriminate based on religion, race, caste, sex, or place of birth.",
+      "speech": "My freedom of speech is being restricted",
+      "speechDesc": "You have the right to freedom of speech and expression, subject only to reasonable restrictions.",
+      "privacy": "My privacy is being violated",
+      "privacyDesc": "The Supreme Court has declared privacy a fundamental right under Article 21.",
+      "forcedLabor": "I am being forced to work against my will",
+      "forcedLaborDesc": "Trafficking, forced labor (begar), and similar forms of exploitation are prohibited under Article 23.",
+      "religion": "My religious freedom is being restricted",
+      "religionDesc": "You have the freedom of conscience and the right to freely profess, practice, and propagate religion.",
+      "education": "My child cannot access education",
+      "educationDesc": "The state must provide free and compulsory education to all children aged 6-14 years under Article 21A.",
+      "challengeGovt": "I want to challenge a government action",
+      "challengeGovtDesc": "You can directly approach the Supreme Court under Article 32 for enforcement of your Fundamental Rights."
+    }
+  },
+  "forum": {
+    "title": "Discussions",
+    "description": "Engage in civil discourse about constitutional rights and civic issues.",
+    "newDiscussion": "New Discussion",
+    "startDiscussion": "Start a Discussion",
+    "noDiscussions": "No discussions yet",
+    "beFirst": "Be the first to start a conversation about your constitutional rights.",
+    "signInToPost": "Sign in to start a discussion",
+    "backToDiscussions": "Back to Discussions",
+    "category": "Category",
+    "titleLabel": "Title",
+    "content": "Content",
+    "postAnonymously": "Post anonymously",
+    "postDiscussion": "Post Discussion",
+    "posting": "Posting...",
+    "categories": {
+      "right_to_speech": "Freedom of Speech",
+      "right_to_equality": "Right to Equality",
+      "right_to_life": "Right to Life & Liberty",
+      "right_to_religion": "Freedom of Religion",
+      "constitutional_law": "Constitutional Law",
+      "current_affairs": "Current Affairs",
+      "general": "General Discussion"
+    }
+  },
+  "report": {
+    "title": "Report a Rights Violation",
+    "description": "Describe what happened and which Fundamental Rights were violated.",
+    "whichRights": "Which rights were violated? (select all that apply)",
+    "describeViolation": "Describe the violation",
+    "submitReport": "Submit Report",
+    "submitted": "Report Submitted",
+    "submittedDesc": "Your report has been recorded. You will be contacted if more information is needed.",
+    "emergencyResources": "Emergency Resources",
+    "disclaimer": "This platform provides educational resources and preliminary reporting assistance. Reports are not legal notices. For immediate legal assistance, contact the helplines listed above or consult a lawyer.",
+    "signInPrompt": "Please sign in to submit a report. You can browse resources without signing in.",
+    "backToHome": "Back to Home",
+    "rights": {
+      "14-18": "Right to Equality (Articles 14-18)",
+      "19-22": "Right to Freedom (Articles 19-22)",
+      "23-24": "Right against Exploitation (Articles 23-24)",
+      "25-28": "Right to Freedom of Religion (Articles 25-28)",
+      "29-30": "Cultural & Educational Rights (Articles 29-30)",
+      "32": "Right to Constitutional Remedies (Article 32)"
+    }
+  },
+  "auth": {
+    "signInTitle": "Sign In to Samvidhan",
+    "signInSubtitle": "Enter your email to join the discussion",
+    "emailLabel": "Email address",
+    "emailPlaceholder": "you@example.com",
+    "signInButton": "Sign In",
+    "demoMode": "Demo mode: enter any email to sign in instantly"
+  },
+  "footer": {
+    "tagline": "Empowering citizens through constitutional awareness and fundamental rights education.",
+    "explore": "Explore",
+    "resources": "Resources"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "notFound": "Page not found"
+  }
+}
